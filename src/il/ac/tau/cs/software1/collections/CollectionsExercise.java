@@ -45,7 +45,15 @@ public class CollectionsExercise {
 	 * @post: lst is not changed
 	 */
 	public static List<Integer> weirdSort(List<Integer> lst, int p) { // Question 15
-		// TODO: implement
-		return null;
+		List<Integer> result = new ArrayList<>(lst);
+		Collections.sort(result, new Comparator<Integer>() {
+			@Override
+			public int compare(Integer a, Integer b) {
+				double scoreA = Math.cos(a % p);
+				double scoreB = Math.cos(b % p);
+				return Double.compare(scoreA, scoreB);
+			}
+		});
+		return result;
 	}
 }
