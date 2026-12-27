@@ -51,7 +51,7 @@ public class A {
 		return k;
 	}
 	
-	public static int getForth() {
+	public int getForth() {
 		System.out.println("007");
 		return getForth(0);
 	}
